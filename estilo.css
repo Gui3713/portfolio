@@ -1,0 +1,61 @@
+*  {
+     margin: 5px;
+     padding: 5px;
+}
+/*CSS vem aqui em baixo*/
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #f5be77a6;
+    
+  
+}
+header{
+    background-color:#f5be77a6;
+    padding: 20px 0px;
+    position: fixed;
+    width: 100%;
+    padding-top: 0px;
+    padding-left: 700px;
+
+}
+
+body p {
+font-family: 'Times New Roman', Times, serif;
+
+}
+body h1 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+body a {
+    text-transform: uppercase;
+    text-decoration: none;
+    color: black;
+}
+body a:hover {
+    text-decoration: underline;
+    color: blue;
+    font-weight: bold;
+      
+}
+
+#apress {
+    margin-bottom: 20px;
+    padding-top: 60px;
+}
+#sobre {
+    margin: 20px 0px; 
+    padding-top: 60px;
+}
+#habil {
+    margin-top: 20px;
+    padding-top: 60px;
+}
+footer{
+    background-color:#f09e33a6;
+}
+
+.icone {
+    fill: white;
+}
