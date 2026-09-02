@@ -5,12 +5,12 @@
 /*CSS vem aqui em baixo*/
 body {
     font-family: 'Times New Roman', Times, serif;
-    background-color: #f5be77a6;
+    background-color: #70bbeea6;
     
   
 }
 header{
-    background-color:#f5be77a6;
+    background-color: #70bbeea6;
     padding: 20px 0px;
     position: fixed;
     width: 100%;
@@ -53,9 +53,15 @@ body a:hover {
     padding-top: 60px;
 }
 footer{
-    background-color:#f09e33a6;
-}
-
+        background-color: cornflowerblue;
+    }
 .icone {
-    fill: white;
-}
+    stroke-width: 5px;
+    width: 75px;
+    height: 75px;
+}   
+  footer ul {
+    display: flex;
+    justify-content: space-around;
+    list-style-type: none;
+  }
