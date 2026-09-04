@@ -45,23 +45,49 @@ body a:hover {
     padding-top: 60px;
 }
 #sobre {
-    margin: 20px 0px; 
+    display: flex;
+    gap: 50px;
     padding-top: 60px;
+    padding-inline: 50px;
 }
+    
+ .LinkIcon{
+    border: red solid 2px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+    padding: 5px;
+    
+ }   
+ .blockIcon {
+    border: blue solid 2px;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+ }
+    
+ .iconSobre {
+    width: 50px;
+    height: 50px;
+ }
+
 #habil {
     margin-top: 20px;
     padding-top: 60px;
 }
+#habil h3{
+    text-align: center
+}
+.habilidadescontainer{
+    border: blue 2px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+ .habilidadesBloco{
+    list-style-type: none;
+ }
 footer{
         background-color: cornflowerblue;
-    }
-.icone {
-    stroke-width: 5px;
-    width: 75px;
-    height: 75px;
-}   
-  footer ul {
-    display: flex;
-    justify-content: space-around;
-    list-style-type: none;
-  }
+ }
