@@ -5,12 +5,11 @@
 /*CSS vem aqui em baixo*/
 body {
     font-family: 'Times New Roman', Times, serif;
-    background-color: #70bbeea6;
+    background-color: grey;
     
   
 }
 header{
-    background-color: #70bbeea6;
     padding: 20px 0px;
     position: fixed;
     width: 100%;
@@ -35,7 +34,7 @@ body a {
 }
 body a:hover {
     text-decoration: underline;
-    color: blue;
+    color: black;
     font-weight: bold;
       
 }
@@ -52,7 +51,7 @@ body a:hover {
 }
     
  .LinkIcon{
-    border: red solid 2px;
+    border: rgb(248, 246, 246) solid 2px;
     display: flex;
     flex-direction: row;
     align-items: center;
@@ -61,7 +60,7 @@ body a:hover {
     
  }   
  .blockIcon {
-    border: blue solid 2px;
+    border: rgb(247, 247, 247) solid 2px;
     display: flex;
     flex-direction: column;
     padding: 5px;
@@ -80,14 +79,56 @@ body a:hover {
     text-align: center
 }
 .habilidadescontainer{
-    border: blue 2px;
+    border: aliceblue 2px;
     display: flex;
     flex-direction: row;
-    justify-content: space-around;
+    justify-content: space-around ;
+
 }
  .habilidadesBloco{
     list-style-type: none;
+    
  }
 footer{
-        background-color: cornflowerblue;
+        background-color: grey;
+ }
+
+ title {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ }
+
+ h3 {
+    font-size: 40px;
+ }
+ 
+ 
+ .sobre {
+ color: black;
+ font-size: 30px;
+ font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ text-align: center;
+ }
+ .contatos {
+    font-size: 20px;
+    text-align: center;
+    ;
+ }
+ .icones {
+    display: flex;
+    justify-content: space-around;
+    font-size: 20px;
+ }
+ 
+ .contatos-habilidades {
+    
+ }
+ .hard,
+ .soft {
+    width:250px; 
+ }
+ .hard{
+    text-align: center;
+ }
+ .soft{
+    text-align: center;
  }
