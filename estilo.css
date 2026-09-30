@@ -4,8 +4,10 @@
 }
 /*CSS vem aqui em baixo*/
 body {
+   
+
     font-family: 'Times New Roman', Times, serif;
-    background-color: grey;
+    background-color: aliceblue;
     
   
 }
@@ -90,7 +92,7 @@ body a:hover {
     
  }
 footer{
-        background-color: grey;
+        background-color: aliceblue;
  }
 
  title {
@@ -118,11 +120,7 @@ footer{
     justify-content: space-around;
     font-size: 20px;
  }
- 
- .contatos-habilidades {
-    
- }
- .hard,
+   
  .soft {
     width:250px; 
  }
@@ -132,3 +130,4 @@ footer{
  .soft{
     text-align: center;
  }
+
