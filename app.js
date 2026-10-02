@@ -1,16 +1,11 @@
-var meutitulo = document.getElementById("tema");
-let botaosimples = document.getElementById("Titulo");
- 
-let fundomarromativado = false
- 
-botaosimples.onclick = trocaClasse;
- 
-function trocaClasse() {
-  if (meutitulo.classList.contains("titulo")) {
-    meutitulo.classList.remove("titulo");
-    meutitulo.classList.add("tema");
-  } else {
-    meutitulo.classList.remove("tema");
-    meutitulo.classList.add("titulo");s
-  }
-}
+const btnTema = document.getElementById("btnTema");
+
+btnTema.addEventListener("click", function () {
+    document.body.classList.toggle("tema-claro");
+
+    if (document.body.classList.contains("tema-claro")) {
+        btnTema.textContent = "☀";
+    } else {
+        btnTema.textContent = "☾";
+    }
+});

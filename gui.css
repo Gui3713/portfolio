@@ -1,0 +1,587 @@
+:root {
+--fundo: #0b0b10;
+--card: #14141c;
+--borda: #25252f;
+--texto: #f82d12;
+--suave: #ec0a0a;
+--destaque: #f31212f3;
+--destaque-suave: rgba(139, 92, 246, 0.14);
+--mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+/* ==============================
+RESET
+============================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+scroll-padding-top: 90px;
+}
+
+body {
+font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+background: var(--fundo);
+color: var(--texto);
+line-height: 1.6;
+transition: background 0.3s, color 0.3s;
+}
+
+a {
+text-decoration: none;
+color: inherit;
+}
+
+/* ==============================
+HEADER
+============================== */
+
+.foter {
+position: sticky;
+top: 0;
+z-index: 10;
+
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+gap: 16px;
+padding: 14px 6%;
+
+background: rgba(11, 11, 16, 0.8);
+backdrop-filter: blur(12px);
+
+border-bottom: 1px solid var(--borda);
+
+
+}
+
+.logo {
+text-decoration: none;
+color: var(--texto);
+}
+
+.logo h1 {
+margin: 0;
+
+
+font-size: 1.15rem;
+font-weight: 700;
+letter-spacing: -0.02em;
+
+transition: color 0.2s;
+
+
+}
+
+.logo:hover h1 {
+color: var(--destaque);
+}
+
+/* ==============================
+MENU
+============================== */
+
+.menu {
+display: flex;
+gap: 28px;
+}
+
+.menu a {
+color: var(--suave);
+text-decoration: none;
+
+
+font-size: 1rem;
+
+transition: color 0.2s;
+
+
+}
+
+.menu a:hover {
+color: var(--destaque);
+}
+
+/* ==============================
+BOTÃO TEMA
+============================== */
+
+.btn-tema {
+width: 40px;
+height: 40px;
+
+
+border-radius: 50%;
+
+border: 1px solid var(--borda);
+
+background: var(--card);
+color: var(--texto);
+
+cursor: pointer;
+
+transition:
+    border-color 0.2s,
+    transform 0.2s;
+
+
+}
+
+.btn-tema::before {
+content: "☾";
+font-size: 1.1rem;
+}
+
+.btn-tema:hover {
+border-color: var(--destaque);
+transform: rotate(15deg);
+}
+
+/* ==============================
+MAIN
+============================== */
+
+main {
+max-width: 1000px;
+
+
+margin: 0 auto;
+
+padding: 0 24px;
+
+
+}
+
+/* ==============================
+SEÇÕES
+============================== */
+
+.secao {
+padding: 80px 0;
+
+
+border-bottom: 1px solid var(--borda);
+
+
+}
+
+.secao h2 {
+margin: 0 0 24px;
+
+
+font-size: clamp(1.8rem, 4vw, 2.6rem);
+
+letter-spacing: -0.03em;
+
+line-height: 1.15;
+
+
+}
+
+.rotulo {
+margin: 0 0 8px;
+
+
+font-family: var(--mono);
+
+font-size: 0.8rem;
+
+letter-spacing: 0.15em;
+
+text-transform: uppercase;
+
+color: var(--destaque);
+}
+
+/* ==============================
+SOBRE
+============================== */
+
+.sobre {
+display: grid;
+
+
+grid-template-columns: 1fr 300px;
+
+column-gap: 64px;
+
+align-items: start;
+
+}
+
+.sobre h2 {
+grid-column: 1;
+grid-row: 1;
+}
+
+.sobre > p {
+grid-column: 1;
+grid-row: 2;
+
+
+margin: 0;
+
+color: var(--suave);
+
+font-size: 1.02rem;
+
+line-height: 1.85;
+}
+
+/* ==============================
+FOTO
+============================== */
+
+.foto {
+grid-column: 2;
+
+
+grid-row: 1 / span 2;
+
+width: 100%;
+
+aspect-ratio: 3 / 4;
+
+position: relative;
+
+overflow: hidden;
+
+border-radius: 20px;
+
+border: 2px dashed var(--borda);
+
+background:
+    radial-gradient(
+        circle at 30% 20%,
+        var(--destaque-suave),
+        transparent 60%
+    ),
+    var(--card);
+
+display: grid;
+
+place-items: center;
+
+text-align: center;
+
+
+}
+
+.foto img {
+position: absolute;
+
+
+inset: 0;
+
+width: 100%;
+height: 100%;
+
+object-fit: cover;
+
+}
+
+.foto:has(img) {
+border-style: solid;
+}
+
+/* ==============================
+HABILIDADES
+============================== */
+
+.habilidades {
+border-bottom: 1px solid var(--borda);
+}
+
+.habilidades h2 {
+margin-bottom: 30px;
+}
+
+.hardskill,
+.soft {
+margin-top: 30px;
+}
+
+.hardskill h3,
+.soft h3 {
+margin-bottom: 14px;
+
+
+font-size: 1.2rem;
+
+
+}
+
+/* ==============================
+TAGS
+============================== */
+
+.tag {
+display: inline-block;
+
+
+margin: 0 8px 10px 0;
+
+padding: 7px 16px;
+
+border-radius: 999px;
+
+border: 1px solid var(--borda);
+
+background: var(--card);
+
+font-family: var(--mono);
+
+font-size: 0.85rem;
+
+transition:
+    border-color 0.2s,
+    color 0.2s,
+    transform 0.2s;
+
+
+}
+
+.tag:hover {
+border-color: var(--destaque);
+
+
+color: var(--destaque);
+
+transform: translateY(-2px);
+
+
+}
+
+/* ==============================
+CONTATO
+============================== */
+
+.contato {
+border-bottom: none;
+}
+
+.contato > p:not(.rotulo) {
+color: var(--suave);
+
+
+
+}
+
+.contatos {
+display: flex;
+
+
+gap: 14px;
+
+margin: 20px 0 0;
+
+padding: 0;
+
+list-style: none;
+
+
+}
+
+.contatos a {
+display: grid;
+
+
+place-items: center;
+
+width: 52px;
+height: 52px;
+
+border-radius: 14px;
+
+background: var(--card);
+
+border: 1px solid transparent;
+
+transition:
+    transform 0.2s,
+    box-shadow 0.2s,
+    border-color 0.2s;
+
+
+}
+
+.contatos a:hover {
+transform: translateY(-4px);
+
+
+border-color: var(--destaque);
+
+box-shadow:
+    0 8px 24px var(--destaque-suave);
+
+}
+
+/* ==============================
+ÍCONES
+============================== */
+
+.icone {
+width: 26px;
+
+
+height: 26px;
+
+display: block;
+
+object-fit: contain;
+
+
+}
+
+/* ==============================
+TEMA CLARO
+============================== */
+
+body.tema-claro {
+--fundo: #f5f5f7;
+
+
+--card: #ffffff;
+
+--borda: #dddddf;
+
+--texto: #17171c;
+
+--suave: #666672;
+
+--destaque: #0c0101;
+
+--destaque-suave: rgba(124, 58, 237, 0.12);
+
+
+}
+
+body.tema-claro .foter {
+background: rgba(245, 245, 247, 0.85);
+}
+
+body.tema-claro .contatos a {
+background: var(--card);
+}
+
+/* ==============================
+MOBILE
+============================== */
+
+@media (max-width: 800px) {
+
+.foter {
+    flex-wrap: wrap;
+
+    justify-content: center;
+}
+
+
+.logo {
+    width: 100%;
+
+    text-align: center;
+}
+
+
+.menu {
+    gap: 16px;
+
+    order: 3;
+
+    width: 100%;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+}
+
+
+.menu a {
+    font-size: 0.85rem;
+}
+
+
+.sobre {
+    grid-template-columns: 1fr;
+}
+
+
+.sobre h2,
+.sobre > p,
+.foto {
+    grid-column: 1;
+
+    grid-row: auto;
+}
+
+
+.foto {
+    order: -1;
+
+    max-width: 280px;
+
+    margin: 0 auto 32px;
+}
+
+
+.secao {
+    padding: 56px 0;
+}
+
+
+html {
+    scroll-padding-top: 130px;
+}
+
+}
+
+/* ==============================
+CELULAR PEQUENO
+============================== */
+
+@media (max-width: 500px) {
+
+main {
+    padding: 0 18px;
+}
+
+
+.menu {
+    gap: 12px;
+}
+
+
+.menu a {
+    font-size: 0.78rem;
+}
+
+
+.logo h1 {
+    font-size: 1rem;
+}
+
+
+.secao h2 {
+    font-size: 1.8rem;
+}
+
+
+.contatos {
+    gap: 10px;
+}
+
+
+.contatos a {
+    width: 48px;
+    height: 48px;
+}
+
+}
